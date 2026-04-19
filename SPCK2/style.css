@@ -1,0 +1,44 @@
+/* Màu nền tổng thể */
+.stApp {
+    background-color: #f1f8f6;
+}
+
+/* Bo góc khung chat */
+[data-testid="stChatMessage"] {
+    border-radius: 20px !important;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+/* Bo góc ô nhập liệu */
+.stChatInputContainer {
+    border-radius: 50px !important;
+    border: 1px solid #d1e7dd !important;
+}
+
+/* Chỉnh màu cho các Tab */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 10px;
+    background-color: white;
+    padding: 10px;
+    border-radius: 50px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    border-radius: 50px;
+    padding: 10px 20px;
+}
+
+/* Highlight tab đang chọn */
+.stTabs [aria-selected="true"] {
+    background-color: #2e7d32 !important;
+    color: white !important;
+}
+
+[data-testid="stChatMessage"] {
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+.stChatInputContainer {
+    border-radius: 50px !important;
+}
